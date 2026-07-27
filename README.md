@@ -580,15 +580,3 @@ git remote -v
 ```
 
 ---
-
-# 27. Final Advice
-
-Before pushing your work, always ask yourself:
-
-- Did I pull the latest changes?
-- Did I create a separate branch?
-- Did I review my code?
-- Is my commit message meaningful?
-- Did I avoid committing sensitive files?
-
-Following these simple habits will help you work confidently on both individual and team-based Data Science projects.
